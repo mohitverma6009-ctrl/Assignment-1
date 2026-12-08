@@ -1,67 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <title>my card</title>
+    <style>
+    body {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 1;
+    }
+    div {
+        padding-left: 10px;
+        height: 8;
+        width: 800px;
+        background-color: rgb(72, 158, 187);
+        border: 1px solid violet;
+    }
+    img {
+    width: 300px;
+    }    
+    </style>
 </head>
-<body id="top">
 
-  <header>
-    <h1>My Portfolio</h1>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<body>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHzVBNDrBOxwtBDWl5watau8yZ_93N7IsgfUkFnGJbqA&s" alt="">
-    <p>Hello! My name is Mohit Verma. I am learning web development.</p>
-  </section>
+<div>
 
-  <section id="skills">
+    <h1>
+       Mohit Verma
+    </h1>
+    <ul>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li>I am pursuing B.Tech in Computer Science</li>
+    </ul>
+
+    <h2>
+        Welcome to my Profile
+    </h2>
+
+    <h3>
+        About me
+    </h3>
+    <p>
+        I am a student of KRM University. I am pursuing B.Tech in Computer Science.
+    </p>
+    <img src="profile.png" />
+    <br>
+
+    <h2>
+        My projects
+    </h2>
+    <ol>
+        <li><a href="https://github.com/pulkitsinghgusain" target="_blank">Project 1: GitHub Repository</a></li>
+        <li><a href="projects.html" target="_blank">Project 2: Project</a></li>
+        <li><a href="projects.html" target="_blank">Project 3: Project</a></li>
+    </ol>
     <h2>My Skills</h2>
-    <table>
-      <tr><th>Skill</th><th>Level</th></tr>
-      <tr><td>HTML</td><td>Beginner</td></tr>
-      <tr><td>CSS</td><td>Beginner</td></tr>
-      <tr><td>JavaScript</td><td>Learning</td></tr>
+    <table border="1">
+    <tr>
+        <th>Skill</th>
+        <th>Level</th>
+    </tr>
+    <tr>
+        <td>HTML</td>
+        <td>Intermediate</td>
+    </tr>
+    <tr>
+        <td>Python</td>
+        <td>Intermediate</td>
+    </tr>
+    <tr>
+        <td>JavaScript</td>
+        <td>Beginner</td>
+    </tr>
     </table>
-  </section>
+    <h2>    
+        Contact Me
+    </h2>
+ <form >
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
 
-  <section id="projects">
-    <h2>My Projects</h2>
-    <div class="project">
-      <h3>Project 1</h3>
-      <p>A simple HTML and CSS webpage.</p>
-    </div>
-    <div class="project">
-      <h3>Project 2</h3>
-      <p>Another awesome mini project.</p>
-    </div>
-  </section>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
 
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <form>
-      <label>Name:</label>
-      <input type="text" placeholder="Enter your name">
-
-      <label>Email:</label>
-      <input type="email" placeholder="Enter your email">
-
-      <label>Message:</label>
-      <textarea placeholder="Write your message"></textarea>
-
-      <button type="submit">Send</button>
-    </form>
-    <a class="back-top" href="#top">↑ Back to Top</a>
-  </section>
-
+        <label for="message">Message:</label>
+        <input type="text" id="message" name="message" placeholder="Enter your message"><br><br>
+        
+        <input type="submit" value="Submit" id="submit" name="submit" required placeholder="Submit your details">
+        <br><br>
+</div>
 </body>
 </html>
